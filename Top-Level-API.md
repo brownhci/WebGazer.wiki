@@ -16,9 +16,9 @@ Here are all the functions you call to control the operation of WebGazer.
      * id = webgazerCanvas
      * style = invisible
     * returns gazer object
-  * gazer pause()
-   * stops all gazer data collection and predictions
-   * returns gazer object
+   * gazer pause()
+    * stops all gazer data collection and predictions
+    * returns gazer object
    * gazer resume()
     * resumes all gazer data collection and predictions after a pause()
     * returns gazer object
