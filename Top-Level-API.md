@@ -6,16 +6,16 @@ Here are all the functions you call to control the operation of WebGazer.
 * gazer singleton namespace object
  * functions
    * gazer begin()
-     * begins collecting click data and activates the camera, should be called as soon as possible to improve accuracy
-     * attaches window click listener
-     * starts clock
-     * video div attached to body
-       * id = webgazerVideoFeed
-       * style = invisible
-     * canvas attached to body
-       * id = webgazerCanvas
-       * style = invisible
-     * returns gazer object
+      * begins collecting click data and activates the camera, should be called as soon as possible to improve accuracy
+      * attaches window click listener
+      * starts clock
+      * video div attached to body
+        * id = webgazerVideoFeed
+        * style = invisible
+      * canvas attached to body
+        * id = webgazerCanvas
+        * style = invisible
+      * returns gazer object
     * gazer pause()
       * stops all gazer data collection and predictions
       * returns gazer object
