@@ -1,9 +1,5 @@
 Here are all the functions you call to control the operation of WebGazer.
 
-* begin()
- * starts WebGazer
-* 
-
 * on include of script in body
  * gazer namespace object introduced
  * overwrites any other gazer data to prevent data contention
