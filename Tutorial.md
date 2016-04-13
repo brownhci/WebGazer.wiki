@@ -10,7 +10,7 @@ The first thing to do is make sure that you have downloaded the gazer.js file. F
 
 Add webgazer.js as a script:
 
-    <script src="gazer.js" type="text/js">
+    <script src="webgazer.js" type="text/js">
 
 ## Javascript
 
