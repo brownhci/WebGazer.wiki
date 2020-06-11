@@ -1,5 +1,3 @@
-# Tutorial
-
 Here is a simple tutorial to get you started using webgazer. Although really, this tutorial code may be the only code you ever need for WebGazer!
 
 ## Download
