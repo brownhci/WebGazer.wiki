@@ -31,7 +31,7 @@ Here are all the functions you call to control the operation of WebGazer.
   * debug functions
     * boolean detectCompatibility()
       * tests for certain browser requirements that webgazer depends on
-      * checked again in begin() //TODO
+      * checked again in begin()
       * returns true if browser meets expectations, false otherwise
     * showVideo(bool)
       * Set whether the video preview is visible or not.
@@ -65,10 +65,10 @@ Here are all the functions you call to control the operation of WebGazer.
     * removeMouseEventListeners
       * Remove the mouse click and move listeners that add training data.
       * @return {webgazer} this
-  * recordScreenPosition(x,y,\[eventType\])
+  * recordScreenPosition(x,y,[eventType])
       * @param {String} x - position on screen in the x axis
       * @param {String} y - position on screen in the y axis
-      * @param {String} eventType \[optional\] - "click" or "move", as per eventTypes, defaults to click.
+      * @param {String} eventType [optional] - "click" or "move", as per eventTypes, defaults to click.
   * setters
     * webgazer setTracker( libraryString )
       * sets which facial recognition library webgazer should use
@@ -100,7 +100,7 @@ Here are all the functions you call to control the operation of WebGazer.
     * webgazer setGazeListener( callback )
       * sets a callback which will be invoked every time webgazer makes a new prediction
       * only one callback can be registered at a time, so in multiple calls to setGazeListener only the last callback will remain registered
-      * callback - function(gazeData, elapsedTime) //TODO this has changed to include results of all regression models
+      * callback - function(gazeData, elapsedTime)
         * gazeData - object or null if prediction failed
           * x - predicted gaze x screen coordinate in pixels
           * y - predicted gaze y screen coordinate in pixels
