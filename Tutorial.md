@@ -2,7 +2,7 @@ Here is a simple tutorial to get you started using webgazer. Although really, th
 
 ## Download
 
-The first thing to do is to make sure that you have downloaded the webgazer.js file. Follow [these download instructions](https://webgazer.cs.brown.edu/#download) or download it directly from this repo [here](https://github.com/brownhci/WebGazer/blob/master/build/webgazer.js).
+The first thing to do is to make sure that you have downloaded the webgazer.js file. Follow [these download instructions](https://webgazer.cs.brown.edu/#download) or download it directly from this repo [here](https://github.com/brownhci/WebGazer/blob/master/dist/webgazer.js).
 
 ## DOM
 
