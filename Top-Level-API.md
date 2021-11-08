@@ -96,6 +96,14 @@ Here are all the functions you call to control the operation of WebGazer.
       * if bool is true: shows a circle with the current best guess given by the prediction model
       * if bool is false: turns off the prediction circle
       * returns webgazer object
+    * webgazer saveDataAcrossSessions(boolean)
+      * if bool is true (default): previous calibration data (from localforage) should be loaded
+      * if bool is false: each user session is independent
+      * returns webgazer object
+    * webgazer applyKalmanFilter(boolean)
+      * if bool is true (default): Kalman filter is applied to gaze predictions (smoothing)
+      * if bool is false: Kalman filter is not applied (makes best prediction at each possible moment)
+      * returns webgazer object
     * setCameraConstraints(constraints)
       * Set whether the video preview is visible or not.
         * Define constraints on the video camera that is used. Useful for non-standard setups.
@@ -177,3 +185,5 @@ Here are all the functions you call to control the operation of WebGazer.
       * returns the current video element canvas that WebGazer uses internally to run its face tracker on
     * getVideoPreviewToCameraResolutionRatio
       * returns array (a,b) where a is width ratio and b is height ratio
+    * getStoredPoints
+      * returns the fifty most recent tracker predictions
