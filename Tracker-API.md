@@ -1,5 +1,5 @@
 * attribute name
-> * .getEyePatches(canvas, width, height)
+> * .getEyePatches(video, canvas, width, height)
 > * .getPositions()
 > * .reset()
 > * .drawFaceOverlay(context, keypoints)
