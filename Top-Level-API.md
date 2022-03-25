@@ -17,7 +17,7 @@ Here are all the functions you call to control the operation of WebGazer.
       * @param colour: of the circle to plot
       * @param x: x-coordinate of the desired point to plot
       * @param y: y-coordinate of the desired point to plot
-    * getPupilFeatures(canvas, width, height)
+    * getPupilFeatures(video, canvas, width, height)
       * Gets the pupil features by following the pipeline which threads an eyes object through each call: curTracker gets eye patches -> blink detector -> pupil detection
       * @param canvas - will have the video drawn onto it
       * @param width - the width of canvas
